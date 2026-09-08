@@ -5,7 +5,7 @@ Responsive **Single Page Application (SPA)** for the IT STEP training center in 
 The application provides information about educational programs, news, vacancies, CT preparation courses, and application forms integrated with Bitrix24 CRM.
 
 ---
-
+**Live Demo:** https://vitebsk-it-step.netlify.app/
 ## Features
 
 - Course catalog for adults, children, and teenagers
