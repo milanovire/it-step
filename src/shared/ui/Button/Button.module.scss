@@ -1,0 +1,108 @@
+@use '@/app/styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: $radius-md;
+  transition: all $transition;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.sm {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.md {
+  padding: 12px 24px;
+  font-size: 15px;
+}
+
+.lg {
+  padding: 16px 32px;
+  font-size: 16px;
+}
+
+.primary {
+  background: $color-primary;
+  color: $color-white;
+
+  &:hover:not(:disabled) {
+    background: $color-primary-dark;
+  }
+
+  &:active:not(:disabled) {
+    background: $color-primary-dark;
+  }
+}
+
+.cta {
+  color: $color-white;
+  background: $color-cta-warm;
+
+  &:hover:not(:disabled) {
+    background: $color-cta-warm-deep;
+  }
+
+  &:active:not(:disabled) {
+    background: $color-cta-warm-deep;
+  }
+}
+
+.ctaSubmit {
+  color: $color-white;
+  background: $color-cta-action;
+
+  &:hover:not(:disabled) {
+    background: $color-cta-action-deep;
+  }
+
+  &:active:not(:disabled) {
+    background: $color-cta-action-deep;
+  }
+}
+
+.secondary {
+  background: $color-white;
+  color: $color-primary;
+  border: 1.5px solid $color-border;
+
+  &:hover:not(:disabled) {
+    border-color: $color-primary;
+    background: $color-primary-light;
+  }
+}
+
+.outline {
+  background: transparent;
+  color: $color-primary;
+  border: 1.5px solid $color-primary;
+
+  &:hover:not(:disabled) {
+    background: $color-primary;
+    color: $color-white;
+  }
+}
+
+.ghost {
+  background: transparent;
+  color: $color-text-secondary;
+
+  &:hover:not(:disabled) {
+    color: $color-primary;
+    background: $color-primary-light;
+  }
+}
+
+.fullWidth {
+  width: 100%;
+}
